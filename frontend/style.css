@@ -1,0 +1,177 @@
+/* ---------- Básico ---------- */
+* {
+  box-sizing: border-box; /* facilita o cálculo de tamanhos */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f5f8;
+  color: #222;
+}
+
+/* ---------- Cabeçalho ---------- */
+.topo {
+  background: #0b5ed7;
+  color: #fff;
+  padding: 16px 20px;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.topo p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+
+/* Área central com largura máxima (fica bonito no computador) */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* ---------- Cards de resumo ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas no computador */
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-titulo {
+  display: block;
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.card strong {
+  font-size: 1.4rem;
+}
+
+/* ---------- Blocos (filtros, mapa, formulário) ---------- */
+.bloco {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.bloco h2 {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+}
+
+/* Linha com campos lado a lado */
+.linha {
+  display: flex;
+  gap: 12px;
+}
+
+label {
+  display: block;
+  flex: 1;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 9px;
+  border: 1px solid #c8ced6;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+/* ---------- Mapa ---------- */
+#mapa {
+  height: 450px; /* o Leaflet precisa de uma altura definida */
+  border-radius: 8px;
+}
+
+.legenda {
+  font-size: 0.9rem;
+  margin: 10px 0 0;
+}
+
+.bolinha {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 4px 0 12px;
+}
+
+.bolinha.baixa { background: #2e9e4f; }
+.bolinha.media { background: #f0a500; }
+.bolinha.alta  { background: #d93025; }
+
+/* ---------- Formulário ---------- */
+.dica {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 12px;
+}
+
+button {
+  background: #0b5ed7;
+  color: #fff;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #094db0;
+}
+
+button:disabled {
+  background: #8aa9d6;
+  cursor: wait;
+}
+
+#mensagem {
+  margin: 10px 0 0;
+  font-weight: bold;
+}
+
+#mensagem.ok   { color: #2e9e4f; }
+#mensagem.erro { color: #d93025; }
+
+/* ---------- Celular (telas até 700px) ---------- */
+@media (max-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr; /* cards um embaixo do outro */
+  }
+
+  .linha {
+    flex-direction: column; /* campos um embaixo do outro */
+    gap: 0;
+  }
+
+  #mapa {
+    height: 320px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

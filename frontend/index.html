@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Faz o site se ajustar bem na tela do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SafeRoute - Segurança colaborativa em Recife</title>
+
+  <!-- CSS do Leaflet (estilo do mapa) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Nosso CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="topo">
+    <h1>SafeRoute</h1>
+    <p>Segurança colaborativa em Recife, PE</p>
+  </header>
+
+  <main class="container">
+
+    <!-- 3 cards de resumo (preenchidos pelo app.js) -->
+    <section class="cards">
+      <div class="card">
+        <span class="card-titulo">Total de ocorrências</span>
+        <strong id="card-total">–</strong>
+      </div>
+      <div class="card">
+        <span class="card-titulo">Bairro com mais registros</span>
+        <strong id="card-bairro">–</strong>
+      </div>
+      <div class="card">
+        <span class="card-titulo">Tipo mais frequente</span>
+        <strong id="card-tipo">–</strong>
+      </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="bloco">
+      <h2>Filtros</h2>
+      <div class="linha">
+        <label>
+          Bairro
+          <select id="filtro-bairro">
+            <option value="">Todos</option>
+          </select>
+        </label>
+        <label>
+          Tipo
+          <select id="filtro-tipo">
+            <option value="">Todos</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="bloco">
+      <h2>Mapa</h2>
+      <div id="mapa"></div>
+      <p class="legenda">
+        <span class="bolinha baixa"></span> Baixa
+        <span class="bolinha media"></span> Média
+        <span class="bolinha alta"></span> Alta
+      </p>
+    </section>
+
+    <!-- Formulário de nova ocorrência -->
+    <section class="bloco">
+      <h2>Registrar nova ocorrência</h2>
+      <form id="formulario">
+        <div class="linha">
+          <label>
+            Tipo
+            <input type="text" id="f-tipo" placeholder="Ex.: Furto" required />
+          </label>
+          <label>
+            Bairro
+            <input type="text" id="f-bairro" placeholder="Ex.: Derby" required />
+          </label>
+        </div>
+
+        <label>
+          Descrição
+          <textarea id="f-descricao" rows="3" required></textarea>
+        </label>
+
+        <div class="linha">
+          <label>
+            Gravidade
+            <select id="f-gravidade">
+              <option value="baixa">Baixa</option>
+              <option value="media" selected>Média</option>
+              <option value="alta">Alta</option>
+            </select>
+          </label>
+          <label>
+            Data
+            <input type="date" id="f-data" />
+          </label>
+        </div>
+
+        <div class="linha">
+          <label>
+            Latitude
+            <input type="number" step="any" id="f-lat" required />
+          </label>
+          <label>
+            Longitude
+            <input type="number" step="any" id="f-lng" required />
+          </label>
+        </div>
+
+        <p class="dica">Dica: clique no mapa para preencher latitude e longitude.</p>
+
+        <button type="submit" id="botao-enviar">Registrar</button>
+        <p id="mensagem" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- JS do Leaflet (o mapa em si) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Nosso JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>

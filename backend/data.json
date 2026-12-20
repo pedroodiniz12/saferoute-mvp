@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "tipo": "Assalto",
+    "bairro": "Boa Viagem",
+    "descricao": "Assalto a pedestre na orla, próximo ao calçadão, no fim da tarde.",
+    "latitude": -8.1195,
+    "longitude": -34.8997,
+    "data": "2026-11-02",
+    "gravidade": "alta"
+  },
+  {
+    "id": 2,
+    "tipo": "Iluminação precária",
+    "bairro": "Santo Amaro",
+    "descricao": "Poste apagado há dias em rua movimentada, deixando o trecho escuro.",
+    "latitude": -8.0463,
+    "longitude": -34.8806,
+    "data": "2026-11-05",
+    "gravidade": "media"
+  },
+  {
+    "id": 3,
+    "tipo": "Furto",
+    "bairro": "Derby",
+    "descricao": "Furto de celular em ponto de ônibus durante o horário de pico.",
+    "latitude": -8.0561,
+    "longitude": -34.8992,
+    "data": "2026-11-09",
+    "gravidade": "media"
+  },
+  {
+    "id": 4,
+    "tipo": "Assalto",
+    "bairro": "Casa Amarela",
+    "descricao": "Assalto a motorista de aplicativo na subida de uma ladeira.",
+    "latitude": -8.0218,
+    "longitude": -34.9172,
+    "data": "2026-11-12",
+    "gravidade": "alta"
+  },
+  {
+    "id": 5,
+    "tipo": "Furto",
+    "bairro": "Graças",
+    "descricao": "Furto de bicicleta deixada em frente a um prédio comercial.",
+    "latitude": -8.0488,
+    "longitude": -34.8985,
+    "data": "2026-11-15",
+    "gravidade": "baixa"
+  },
+  {
+    "id": 6,
+    "tipo": "Iluminação precária",
+    "bairro": "Recife Antigo",
+    "descricao": "Falta de iluminação em rua próxima ao Marco Zero à noite.",
+    "latitude": -8.0631,
+    "longitude": -34.8711,
+    "data": "2026-11-18",
+    "gravidade": "baixa"
+  },
+  {
+    "id": 7,
+    "tipo": "Assalto",
+    "bairro": "Boa Viagem",
+    "descricao": "Assalto a turista perto de um hotel na Avenida Boa Viagem.",
+    "latitude": -8.1262,
+    "longitude": -34.9018,
+    "data": "2026-11-21",
+    "gravidade": "alta"
+  },
+  {
+    "id": 8,
+    "tipo": "Vandalismo",
+    "bairro": "Boa Vista",
+    "descricao": "Pichação e danos em ponto de ônibus e mobiliário urbano.",
+    "latitude": -8.0589,
+    "longitude": -34.8886,
+    "data": "2026-11-25",
+    "gravidade": "baixa"
+  },
+  {
+    "id": 9,
+    "tipo": "Furto",
+    "bairro": "Santo Amaro",
+    "descricao": "Furto de fios de cobre de poste, deixando a rua sem energia.",
+    "latitude": -8.0441,
+    "longitude": -34.8789,
+    "data": "2026-12-01",
+    "gravidade": "media"
+  },
+  {
+    "id": 10,
+    "tipo": "Assalto",
+    "bairro": "Casa Amarela",
+    "descricao": "Tentativa de assalto a estudante na saída da escola.",
+    "latitude": -8.0245,
+    "longitude": -34.9201,
+    "data": "2026-12-04",
+    "gravidade": "media"
+  }
+]
